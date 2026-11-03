@@ -22,6 +22,8 @@
     # ghosttty fix
     systemd.user.services."app-com.mitchellh.ghostty" = {
       overrideStrategy = "asDropin";
+      path = lib.mkForce [];
+      environment = lib.mkForce {};
       serviceConfig = {
         Type = "simple";
       };
