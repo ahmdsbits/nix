@@ -14,7 +14,6 @@
     
     boot.plymouth.extraConfig = "DeviceScale=1";
     boot.consoleLogLevel = 0;
-    boot.initrd.verbose = false;
     
     boot.kernelPackages = pkgs.linuxPackages_latest;
 
@@ -45,8 +44,6 @@
       # "i915.force_probe=!7dd5"
       # "xe.force_probe=7dd5"
     ];
-
-    boot.initrd.systemd.enable = true;
 
     # boot.loader.systemd-boot.enable = true;
     # boot.loader.timeout = 0;
