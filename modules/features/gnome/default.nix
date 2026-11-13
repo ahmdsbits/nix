@@ -4,7 +4,6 @@
     services.pipewire.audio.enable = true;
     services.pipewire.alsa.enable = true;
     services.pipewire.pulse.enable = true;
-    services.pipewire.jack.enable = true;
     
     services.xserver.enable = true;
     services.xserver.xkb.layout = "us";
