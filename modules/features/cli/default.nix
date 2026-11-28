@@ -10,7 +10,6 @@
       trashy
       yq
       screen
-      zellij
     ];
     
     programs.nix-ld.libraries = with pkgs; [
