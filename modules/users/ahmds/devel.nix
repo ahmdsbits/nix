@@ -7,7 +7,6 @@
       python3
 
       # Devtools
-      steelix
       lua-language-server
       stylua
       nixd
