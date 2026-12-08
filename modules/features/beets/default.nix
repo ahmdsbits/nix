@@ -60,6 +60,10 @@
           ifempty = true;
         };
 
+        lyrics = {
+          sources = [ "lrclib" "lrcmux" "genius" ];
+        };
+
         lastgenre = {
           cleanup_existing = true;
           force = true;
