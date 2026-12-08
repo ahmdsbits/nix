@@ -1,29 +1,11 @@
 <monitors version="2">
   <configuration>
-    <layoutmode>physical</layoutmode>
+    <layoutmode>logical</layoutmode>
     <logicalmonitor>
       <x>0</x>
       <y>0</y>
-      <scale>1</scale>
+      <scale>1.25</scale>
       <primary>yes</primary>
-      <monitor>
-        <monitorspec>
-          <connector>HDMI-1</connector>
-          <vendor>HWP</vendor>
-          <product>HP 22es</product>
-          <serial>3CM7161604   </serial>
-        </monitorspec>
-        <mode>
-          <width>1920</width>
-          <height>1080</height>
-          <rate>60.000</rate>
-        </mode>
-      </monitor>
-    </logicalmonitor>
-    <logicalmonitor>
-      <x>1920</x>
-      <y>0</y>
-      <scale>1</scale>
       <monitor>
         <monitorspec>
           <connector>eDP-1</connector>
@@ -42,25 +24,6 @@
   <configuration>
     <layoutmode>logical</layoutmode>
     <logicalmonitor>
-      <x>0</x>
-      <y>0</y>
-      <scale>1</scale>
-      <primary>yes</primary>
-      <monitor>
-        <monitorspec>
-          <connector>HDMI-1</connector>
-          <vendor>HWP</vendor>
-          <product>HP 22es</product>
-          <serial>3CM7161604   </serial>
-        </monitorspec>
-        <mode>
-          <width>1920</width>
-          <height>1080</height>
-          <rate>60.000</rate>
-        </mode>
-      </monitor>
-    </logicalmonitor>
-    <logicalmonitor>
       <x>1920</x>
       <y>0</y>
       <scale>1.25</scale>
@@ -75,6 +38,25 @@
           <width>1920</width>
           <height>1200</height>
           <rate>60.003</rate>
+        </mode>
+      </monitor>
+    </logicalmonitor>
+    <logicalmonitor>
+      <x>0</x>
+      <y>0</y>
+      <scale>1</scale>
+      <primary>yes</primary>
+      <monitor>
+        <monitorspec>
+          <connector>HDMI-1</connector>
+          <vendor>CND</vendor>
+          <product>MP251 E14L</product>
+          <serial>PD2M596902393</serial>
+        </monitorspec>
+        <mode>
+          <width>1920</width>
+          <height>1080</height>
+          <rate>143.997</rate>
         </mode>
       </monitor>
     </logicalmonitor>
