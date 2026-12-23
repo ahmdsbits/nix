@@ -1,12 +1,7 @@
 { self, ... }: {
-  flake.modules.nixos.ahmd-lpl = { pkgs, ... }: {
+  flake.modules.nixos.ahmd-lpl = { ... }: {
     home-manager.users.root.imports = [ self.modules.homeManager.ahmd-lpl ];
     networking.hostName = "ahmd-lpl";
-    environment.systemPackages = with pkgs; [
-      dotnetCorePackages.sdk_10_0
-    ];
-    environment.sessionVariables = {
-      DOTNET_ROOT = "${pkgs.dotnetCorePackages.sdk_10_0}/share/dotnet";
-    };
+    services.cloudflare-warp.enable = true;
   };
 }
